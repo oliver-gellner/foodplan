@@ -9,6 +9,11 @@ Seitenbetreiber nachlesen können, was da bei ihnen anklopft — der
 User-Agent der Software verweist hierher. Der Quelltext ist nicht
 öffentlich.
 
+> **Seit dem 2. Dezember 2026 ist der Abruf pausiert.** Foodplan ruft derzeit
+> keine Wochenangebote ab, weder automatisch noch manuell. Diese Seite
+> beschreibt, was geschieht, falls er wieder eingeschaltet wird; dann wird
+> sie entsprechend aktualisiert.
+
 ## Was die Software abruft
 
 Um Wochenangebote neben die Einkaufsliste stellen zu können, ruft Foodplan
